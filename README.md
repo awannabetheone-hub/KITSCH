@@ -1,9 +1,8 @@
-# MyVPetterra Project
-
-myvpetterraproject is a web-based project, the concept is a world in a toy box. where user can take care the toys like pets. thought the pet is still missing, i havent make the pet yet.
+# KITSCH
+this is a web-based project, the concept is a world in a toy box. user can interact with the toy inside
 
 # Why i make it
-i want to learn more about javascript and i really like to make this interactive world i like play pet game and i like cute thing like toys
+i want to learn more about javascript and i really like to make this interactive world, i think it would be amazing to play with toy inside the box 
 
 **Live demo:** [myvpetterraproject.vercel.app](https://myvpetterraproject.vercel.app)
 
@@ -15,11 +14,11 @@ i want to learn more about javascript and i really like to make this interactive
 - Look around by dragging in the scene; jump with Space or the on-screen jump button.
 - Room surfaces use image textures loaded from `public/asset/the world/`.
 
-This is an early prototype focused on the entry interaction and room exploration. A virtual pet character and pet-care interactions are not implemented yet.
+This is an early prototype focused on the entry interaction and room exploration. i still need to add more toy and make more features
 
 ## Screenshot
 
-![MyVPetterra 3D room](docs/screenshot.png)
+![3D room](docs/screenshot.png)
 [Watch gameplay](docs/game_play.mp4)
 
 ## Run Locally
